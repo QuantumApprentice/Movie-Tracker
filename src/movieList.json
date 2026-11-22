@@ -6914,8 +6914,9 @@
   "runtime_m": 88
  },
  {
-  "watched": false,
-  "title": "Time Cop",
+  "watched": true,
+  "watchdate": "11.21.26",
+  "title": "Timecop",
   "year": "1994",
   "runtime_hm": "1h39m",
   "links": {
@@ -6926,7 +6927,12 @@
     "https://youtu.be/A7kvEavoiAc"
    ]
   },
-  "id": "time-cop-1994"
+  "watchdate_arr": [
+   "20261121"
+  ],
+  "id": "timecop-1994",
+  "dbid": 8831,
+  "runtime_m": 98
  },
  {
   "watched": true,
@@ -9032,7 +9038,8 @@
   "runtime_m": 128
  },
  {
-  "watched": false,
+  "watched": true,
+  "watchdate": "11.21.26",
   "title": "Captain America: Brave New World",
   "year": "2025",
   "runtime_hm": "1h59m",
@@ -9042,6 +9049,9 @@
     "https://youtu.be/O_A8HdCDaWM"
    ]
   },
+  "watchdate_arr": [
+   "20261121"
+  ],
   "id": "captain-america-brave-new-world-2025",
   "dbid": 822119,
   "runtime_m": 119
@@ -9906,7 +9916,7 @@
   },
   "id": "the-great-dictator-1940",
   "dbid": 914,
-  "runtime_m": 125
+  "runtime_m": 124
  },
  {
   "watched": true,
@@ -11036,7 +11046,7 @@
   },
   "id": "the-guyver-1991",
   "dbid": 15026,
-  "runtime_m": 92
+  "runtime_m": 93
  },
  {
   "watched": true,
@@ -12970,7 +12980,7 @@
   },
   "id": "jaws-3-1983",
   "dbid": 17692,
-  "runtime_m": 98
+  "runtime_m": 99
  },
  {
   "watched": false,
@@ -16640,7 +16650,7 @@
   "links": {},
   "id": "timecop-1994",
   "dbid": 8831,
-  "runtime_m": 99
+  "runtime_m": 98
  },
  {
   "watched": false,
@@ -17544,14 +17554,16 @@
  {
   "watched": false,
   "title": "Island of Fire",
-  "year": "1990",
+  "year": "1991",
   "runtime_hm": "1h36m",
   "links": {
    "movie": [
     "https://youtu.be/la-J5K_dJA4"
    ]
   },
-  "id": "island-of-fire-1990"
+  "id": "island-of-fire-1991",
+  "dbid": 18767,
+  "runtime_m": 124
  },
  {
   "watched": false,
@@ -19590,7 +19602,7 @@
   "links": {},
   "id": "the-world-of-apu-1959",
   "dbid": 896,
-  "runtime_m": 105
+  "runtime_m": 107
  },
  {
   "watched": false,
@@ -22811,7 +22823,7 @@
  {
   "watched": true,
   "watchdate": "12.20.25",
-  "title": "Santa Clause Conquers the Martians",
+  "title": "Santa Claus Conquers the Martians",
   "year": "1964",
   "runtime_hm": "1h9m",
   "links": {
@@ -22822,7 +22834,9 @@
   "watchdate_arr": [
    "20251220"
   ],
-  "id": "santa-clause-conquers-the-martians-1964"
+  "id": "santa-claus-conquers-the-martians-1964",
+  "dbid": 32307,
+  "runtime_m": 81
  },
  {
   "watched": true,
