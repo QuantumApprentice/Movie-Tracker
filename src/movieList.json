@@ -4152,6 +4152,130 @@
   "runtime_m": 102
  },
  {
+  "watched": false,
+  "title": "Transcendence",
+  "year": "2014",
+  "runtime_hm": "1h59m",
+  "links": {
+   "trailer": [
+    "https://youtu.be/VCTen3-B8GU"
+   ]
+  },
+  "id": "transcendence-2014",
+  "dbid": 157353,
+  "runtime_m": 119
+ },
+ {
+  "watched": true,
+  "watchdate": "02.07.26",
+  "title": "Snakes on a Plane",
+  "year": "2006",
+  "runtime_hm": "1h45m",
+  "links": {
+   "trailer": [
+    "https://youtu.be/qRK9SlFadEY"
+   ]
+  },
+  "watchdate_arr": [
+   "20260207"
+  ],
+  "id": "snakes-on-a-plane-2006",
+  "dbid": 326,
+  "runtime_m": 105
+ },
+ {
+  "watched": true,
+  "watchdate": "03.21.26",
+  "title": "Cocaine Bear",
+  "year": "2023",
+  "runtime_hm": "1h35m",
+  "links": {
+   "trailer": [
+    "https://youtu.be/vwjq-r4TVso"
+   ]
+  },
+  "watchdate_arr": [
+   "20260321"
+  ],
+  "id": "cocaine-bear-2023",
+  "dbid": 804150,
+  "runtime_m": 95
+ },
+ {
+  "watched": false,
+  "title": "Eight Legged Freaks",
+  "year": "2002",
+  "runtime_hm": "1h39m",
+  "links": {
+   "trailer": [
+    "https://youtu.be/RvEZ32oFtTw"
+   ]
+  },
+  "id": "eight-legged-freaks-2002",
+  "dbid": 8869,
+  "runtime_m": 99
+ },
+ {
+  "watched": false,
+  "title": "Balls of Fury",
+  "year": "2007",
+  "runtime_hm": "1h30m",
+  "links": {
+   "trailer": [
+    "https://youtu.be/mkdGH9kVuXk"
+   ]
+  },
+  "id": "balls-of-fury-2007",
+  "dbid": 9750,
+  "runtime_m": 90
+ },
+ {
+  "watched": true,
+  "watchdate": "05.02.26",
+  "title": "The League of Extraordinary Gentlemen",
+  "year": "2003",
+  "runtime_hm": "1h50m",
+  "links": {
+   "trailer": [
+    "https://youtu.be/vKI2of69xfA"
+   ]
+  },
+  "watchdate_arr": [
+   "20260502"
+  ],
+  "id": "the-league-of-extraordinary-gentlemen-2003",
+  "dbid": 8698,
+  "runtime_m": 110
+ },
+ {
+  "watched": false,
+  "title": "The Cheap Detective",
+  "year": "1978",
+  "runtime_hm": "1h32m",
+  "links": {
+   "trailer": [
+    "https://youtu.be/6OKbUnfU6Zs"
+   ]
+  },
+  "id": "the-cheap-detective-1978",
+  "dbid": 14584,
+  "runtime_m": 92
+ },
+ {
+  "watched": false,
+  "title": "Murder By Death",
+  "year": "1976",
+  "runtime_hm": "1h35m",
+  "links": {
+   "trailer": [
+    "https://youtu.be/NKFWMFJsO8w"
+   ]
+  },
+  "id": "murder-by-death-1976",
+  "dbid": 6037,
+  "runtime_m": 94
+ },
+ {
   "watched": true,
   "watchdate": "09.12.26",
   "title": "Zatoichi",
@@ -4363,99 +4487,17 @@
  },
  {
   "watched": false,
-  "title": "Transcendence",
-  "year": "2014",
-  "runtime_hm": "1h59m",
+  "title": "One Crazy Summer",
+  "year": "1986",
+  "runtime_hm": "1h33m",
   "links": {
    "trailer": [
-    "https://youtu.be/VCTen3-B8GU"
+    "https://youtu.be/araGhvv2IDg"
    ]
   },
-  "id": "transcendence-2014",
-  "dbid": 157353,
-  "runtime_m": 119
- },
- {
-  "watched": true,
-  "watchdate": "02.07.26",
-  "title": "Snakes on a Plane",
-  "year": "2006",
-  "runtime_hm": "1h45m",
-  "links": {
-   "trailer": [
-    "https://youtu.be/qRK9SlFadEY"
-   ]
-  },
-  "watchdate_arr": [
-   "20260207"
-  ],
-  "id": "snakes-on-a-plane-2006",
-  "dbid": 326,
-  "runtime_m": 105
- },
- {
-  "watched": true,
-  "watchdate": "03.21.26",
-  "title": "Cocaine Bear",
-  "year": "2023",
-  "runtime_hm": "1h35m",
-  "links": {
-   "trailer": [
-    "https://youtu.be/vwjq-r4TVso"
-   ]
-  },
-  "watchdate_arr": [
-   "20260321"
-  ],
-  "id": "cocaine-bear-2023",
-  "dbid": 804150,
-  "runtime_m": 95
- },
- {
-  "watched": false,
-  "title": "Eight Legged Freaks",
-  "year": "2002",
-  "runtime_hm": "1h39m",
-  "links": {
-   "trailer": [
-    "https://youtu.be/RvEZ32oFtTw"
-   ]
-  },
-  "id": "eight-legged-freaks-2002",
-  "dbid": 8869,
-  "runtime_m": 99
- },
- {
-  "watched": false,
-  "title": "Balls of Fury",
-  "year": "2007",
-  "runtime_hm": "1h30m",
-  "links": {
-   "trailer": [
-    "https://youtu.be/mkdGH9kVuXk"
-   ]
-  },
-  "id": "balls-of-fury-2007",
-  "dbid": 9750,
-  "runtime_m": 90
- },
- {
-  "watched": true,
-  "watchdate": "05.02.26",
-  "title": "The League of Extraordinary Gentlemen",
-  "year": "2003",
-  "runtime_hm": "1h50m",
-  "links": {
-   "trailer": [
-    "https://youtu.be/vKI2of69xfA"
-   ]
-  },
-  "watchdate_arr": [
-   "20260502"
-  ],
-  "id": "the-league-of-extraordinary-gentlemen-2003",
-  "dbid": 8698,
-  "runtime_m": 110
+  "id": "one-crazy-summer-1986",
+  "dbid": 18282,
+  "runtime_m": 93
  },
  {
   "watched": false,
@@ -7590,6 +7632,7 @@
  },
  {
   "watched": true,
+  "watchdate": "11.28.26",
   "title": "Better Off Dead",
   "year": "1985",
   "runtime_hm": "1h37m",
@@ -7598,6 +7641,9 @@
     "https://youtu.be/NdSavg_i_lw"
    ]
   },
+  "watchdate_arr": [
+   "20261128"
+  ],
   "id": "better-off-dead-1985",
   "dbid": 13667,
   "runtime_m": 97
@@ -9057,7 +9103,8 @@
   "runtime_m": 119
  },
  {
-  "watched": false,
+  "watched": true,
+  "watchdate": "11.28.26",
   "title": "Thunderbolts*",
   "year": "2025",
   "runtime_hm": "2h7m",
@@ -9067,6 +9114,9 @@
     "https://youtu.be/-sAOWhvheK8"
    ]
   },
+  "watchdate_arr": [
+   "20261128"
+  ],
   "id": "thunderbolts-2025",
   "dbid": 986056,
   "runtime_m": 127
@@ -9075,6 +9125,7 @@
   "watched": false,
   "title": "The Fantastic Four: First Steps",
   "year": "2025",
+  "runtime_hm": "1h55m",
   "links": {
    "trailer": [
     "https://youtu.be/mvP1DRM4Sqw",
@@ -9089,6 +9140,7 @@
   "watched": false,
   "title": "Spider-Man: Brand New Day",
   "year": "2026",
+  "runtime_hm": "2h25m",
   "links": {
    "trailer": [
     "https://youtu.be/62bIsvRcPv0",
@@ -9132,6 +9184,16 @@
   "id": "venom-let-there-be-carnage-2021",
   "dbid": 580489,
   "runtime_m": 97
+ },
+ {
+  "watched": false,
+  "title": "Venom: The Last Dance",
+  "year": "2024",
+  "runtime_hm": "1h50m",
+  "links": {},
+  "id": "venom-the-last-dance-2024",
+  "dbid": 912649,
+  "runtime_m": 109
  },
  {
   "watched": false,
@@ -23527,7 +23589,7 @@
   "year": "2003",
   "links": {},
   "id": "hajime-no-ippo-2003",
-  "dbid": 45287,
-  "runtime_m": 90
+  "dbid": 45288,
+  "runtime_m": 60
  }
 ]
