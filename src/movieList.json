@@ -6827,7 +6827,7 @@
   "runtime_m": 102
  },
  {
-  "watched": false,
+  "watched": true,
   "title": "Road House",
   "year": "1989",
   "runtime_hm": "1h54m",
@@ -6991,7 +6991,7 @@
   "runtime_m": 95
  },
  {
-  "watched": false,
+  "watched": true,
   "title": "Jurassic Park",
   "year": "1993",
   "runtime_hm": "2h7m",
@@ -9122,7 +9122,8 @@
   "runtime_m": 127
  },
  {
-  "watched": false,
+  "watched": true,
+  "watchdate": "12.05.26",
   "title": "The Fantastic Four: First Steps",
   "year": "2025",
   "runtime_hm": "1h55m",
@@ -9132,6 +9133,9 @@
     "https://youtu.be/18QQWa5MEcs"
    ]
   },
+  "watchdate_arr": [
+   "20261205"
+  ],
   "id": "the-fantastic-four-first-steps-2025",
   "dbid": 617126,
   "runtime_m": 115
@@ -9651,7 +9655,7 @@
   ],
   "id": "mchales-navy-1997",
   "dbid": 14908,
-  "runtime_m": 108
+  "runtime_m": 109
  },
  {
   "watched": true,
@@ -10688,6 +10692,20 @@
  },
  {
   "watched": false,
+  "title": "Futureworld",
+  "year": "1976",
+  "runtime_hm": "1h48m",
+  "links": {
+   "trailer": [
+    "https://youtu.be/yr3a2AL62Ak"
+   ]
+  },
+  "id": "futureworld-1976",
+  "dbid": 10640,
+  "runtime_m": 108
+ },
+ {
+  "watched": false,
   "title": "Rollerball",
   "year": "1975",
   "runtime_hm": "2h5m",
@@ -10713,20 +10731,6 @@
   "id": "three-days-of-the-condor-1975",
   "dbid": 11963,
   "runtime_m": 117
- },
- {
-  "watched": false,
-  "title": "Futureworld",
-  "year": "1976",
-  "runtime_hm": "1h48m",
-  "links": {
-   "trailer": [
-    "https://youtu.be/yr3a2AL62Ak"
-   ]
-  },
-  "id": "futureworld-1976",
-  "dbid": 10640,
-  "runtime_m": 108
  },
  {
   "watched": false,
@@ -19935,7 +19939,7 @@
   ],
   "id": "star-trek-the-motion-picture-1979",
   "dbid": 152,
-  "runtime_m": 131
+  "runtime_m": 132
  },
  {
   "watched": true,
@@ -23376,7 +23380,8 @@
   "runtime_m": 112
  },
  {
-  "watched": false,
+  "watched": true,
+  "watchdate": "12.05.26",
   "title": "We're No Angels",
   "year": "1955",
   "runtime_hm": "1h45m",
@@ -23385,6 +23390,9 @@
     "https://youtu.be/COGLBSB7Fwg"
    ]
   },
+  "watchdate_arr": [
+   "20261205"
+  ],
   "id": "were-no-angels-1955",
   "dbid": 5996,
   "runtime_m": 106
