@@ -1588,7 +1588,7 @@
  },
  {
   "watched": true,
-  "watchdate": "12.27.25",
+  "watchdate": "12.27.25./12.19.26",
   "title": "Gremlins",
   "year": "1984",
   "runtime_hm": "1h46m",
@@ -1598,6 +1598,7 @@
    ]
   },
   "watchdate_arr": [
+   "20261219",
    "20251227"
   ],
   "id": "gremlins-1984",
@@ -1605,7 +1606,8 @@
   "runtime_m": 106
  },
  {
-  "watched": false,
+  "watched": true,
+  "watchdate": "12.19.26",
   "title": "Gremlins 2: The New Batch",
   "year": "1990",
   "runtime_hm": "1h46m",
@@ -1614,6 +1616,9 @@
     "https://youtu.be/AdCp0qLqnCY"
    ]
   },
+  "watchdate_arr": [
+   "20261219"
+  ],
   "id": "gremlins-2-the-new-batch-1990",
   "dbid": 928,
   "runtime_m": 106
@@ -9141,7 +9146,8 @@
   "runtime_m": 115
  },
  {
-  "watched": false,
+  "watched": true,
+  "watchdate": "12.12.26",
   "title": "Spider-Man: Brand New Day",
   "year": "2026",
   "runtime_hm": "2h25m",
@@ -9151,6 +9157,9 @@
     "https://youtu.be/daXaTug8rL4"
    ]
   },
+  "watchdate_arr": [
+   "20261212"
+  ],
   "id": "spider-man-brand-new-day-2026",
   "dbid": 969681,
   "runtime_m": 145
@@ -22666,7 +22675,7 @@
  },
  {
   "watched": true,
-  "watchdate": "12.17.21./12.23.22./12.22.24./12.25.25",
+  "watchdate": "12.17.21./12.23.22./12.22.24./12.25.25./12.13.26",
   "title": "Die Hard 2: Die Harder",
   "year": "1990",
   "runtime_hm": "2h4m",
@@ -22676,6 +22685,7 @@
    ]
   },
   "watchdate_arr": [
+   "20261213",
    "20251225",
    "20241222",
    "20221223",
@@ -23014,7 +23024,7 @@
  },
  {
   "watched": true,
-  "watchdate": "12.22.24",
+  "watchdate": "12.22.24./12.20.26",
   "title": "A Charlie Brown Christmas",
   "year": "1965",
   "links": {
@@ -23023,6 +23033,7 @@
    ]
   },
   "watchdate_arr": [
+   "20261220",
    "20241222"
   ],
   "id": "a-charlie-brown-christmas-1965",
@@ -23175,7 +23186,11 @@
   "title": "One Magic Christmas",
   "year": "1985",
   "runtime_hm": "1h29m",
-  "links": {},
+  "links": {
+   "trailer": [
+    "https://youtu.be/RX45tFp9MEI"
+   ]
+  },
   "id": "one-magic-christmas-1985",
   "dbid": 13380,
   "runtime_m": 88
@@ -23336,6 +23351,19 @@
   "id": "the-holiday-2006",
   "dbid": 1581,
   "runtime_m": 136
+ },
+ {
+  "watched": false,
+  "title": "Tokyo Godfathers",
+  "year": "2003",
+  "links": {
+   "(1h32m) trailer": [
+    "https://youtu.be/abN9w3C46Aw"
+   ]
+  },
+  "id": "tokyo-godfathers-2003",
+  "dbid": 13398,
+  "runtime_m": 92
  },
  {
   "watched": false,
