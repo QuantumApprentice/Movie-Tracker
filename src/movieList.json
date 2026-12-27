@@ -7403,7 +7403,7 @@
   ],
   "id": "the-abyss-1989",
   "dbid": 2756,
-  "runtime_m": 140
+  "runtime_m": 171
  },
  {
   "watched": true,
@@ -22654,7 +22654,7 @@
  },
  {
   "watched": true,
-  "watchdate": "12.10.21./12.17.22./12.21.24./12.25.25",
+  "watchdate": "12.10.21./12.17.22./12.21.24./12.25.25./12.26.26",
   "title": "Die Hard",
   "year": "1988",
   "runtime_hm": "2h12m",
@@ -22664,6 +22664,7 @@
    ]
   },
   "watchdate_arr": [
+   "20261226",
    "20251225",
    "20241221",
    "20221217",
@@ -22895,6 +22896,19 @@
   "id": "dr-seuss-how-the-grinch-stole-christmas-2000",
   "dbid": 8871,
   "runtime_m": 105
+ },
+ {
+  "watched": true,
+  "watchdate": "12.26.26",
+  "title": "How the Grinch Stole Christmas!",
+  "year": "1966",
+  "links": {},
+  "watchdate_arr": [
+   "20261226"
+  ],
+  "id": "how-the-grinch-stole-christmas-1966",
+  "dbid": 13377,
+  "runtime_m": 25
  },
  {
   "watched": true,
@@ -23353,7 +23367,8 @@
   "runtime_m": 136
  },
  {
-  "watched": false,
+  "watched": true,
+  "watchdate": "12.26.26",
   "title": "Tokyo Godfathers",
   "year": "2003",
   "links": {
@@ -23361,6 +23376,9 @@
     "https://youtu.be/abN9w3C46Aw"
    ]
   },
+  "watchdate_arr": [
+   "20261226"
+  ],
   "id": "tokyo-godfathers-2003",
   "dbid": 13398,
   "runtime_m": 92
